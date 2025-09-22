@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rewards Zone - Earn & Redeem</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-b from-purple-600 to-purple-900 min-h-screen text-white flex justify-center">
+
+  <div class="w-full max-w-md bg-white text-black rounded-2xl shadow-lg m-4 p-4">
+    
+    <!-- Daily Bonus -->
+    <div class="bg-pink-500 text-white font-bold text-center p-3 rounded-xl mb-4">
+      🎁 Daily Login Bonus: +₹50 
+      <span id="bonusStatus" class="block mt-1 text-green-200">Claimed</span>
+    </div>
+
+    <!-- Rewards Zone -->
+    <h2 class="text-2xl font-bold text-center mb-2">Rewards Zone</h2>
+    <div class="text-center text-lg font-semibold">
+      Balance: ₹<span id="balance">200</span>
+    </div>
+    <div class="w-full bg-gray-200 rounded-full h-3 mt-2">
+      <div id="progressBar" class="bg-purple-500 h-3 rounded-full" style="width:20%"></div>
+    </div>
+    <p class="text-center text-gray-600 mt-1">₹<span id="balanceText">200</span> / ₹1000</p>
+
+    <!-- Tasks -->
+    <h3 class="text-xl font-bold mt-5 mb-2">📋 Tasks</h3>
+    <div id="taskList" class="space-y-2">
+      <!-- 10 Fixed Tasks with Links -->
+      <div class="flex justify-between items-center bg-gray-100 rounded-xl p-3">
+        <div>
+          <p class="font-bold">Channel 1</p>
+          <p class="text-sm text-gray-600">Earn ₹100</p>
+        </div>
+        <a href="https://t.me/+nxUu-w3yNPs1OWY1" target="_blank">
+          <button class="joinBtn bg-purple-500 text-white px-4 py-1 rounded-xl">Join</button>
+        </a>
+      </div>
+
+      <div class="flex justify-between items-center bg-gray-100 rounded-xl p-3">
+        <div>
+          <p class="font-bold">Channel 2</p>
+          <p class="text-sm text-gray-600">Earn ₹100</p>
+        </div>
+        <a href="https://t.me/+xyfHXKLZalsyMmM1" target="_blank">
+          <button class="joinBtn bg-purple-500 text-white px-4 py-1 rounded-xl">Join</button>
+        </a>
+      </div>
+
+      <div class="flex justify-between items-center bg-gray-100 rounded-xl p-3">
+        <div>
+          <p class="font-bold">Channel 3</p>
+          <p class="text-sm text-gray-600">Earn ₹100</p>
+        </div>
+        <a href="https://t.me/+VwVCrdDmqe9lMmY1" target="_blank">
+          <button class="joinBtn bg-purple-500 text-white px-4 py-1 rounded-xl">Join</button>
+        </a>
+      </div>
+
+      <div class="flex justify-between items-center bg-gray-100 rounded-xl p-3">
+        <div>
+          <p class="font-bold">Channel 4</p>
+          <p class="text-sm text-gray-600">Earn ₹100</p>
+        </div>
+        <a href="https://t.me/+Yl3Jn1f9a2k5ZmQ1" target="_blank">
+          <button class="joinBtn bg-purple-500 text-white px-4 py-1 rounded-xl">Join</button>
+        </a>
+      </div>
+
+      <div class="flex justify-between items-center bg-gray-100 rounded-xl p-3">
+        <div>
+          <p class="font-bold">Channel 5</p>
+          <p class="text-sm text-gray-600">Earn ₹100</p>
+        </div>
+        <a href="https://t.me/+fi5WNl9lVG5mNDNl" target="_blank">
+          <button class="joinBtn bg-purple-500 text-white px-4 py-1 rounded-xl">Join</button>
+        </a>
+      </div>
+
+      <div class="flex justify-between items-center bg-gray-100 rounded-xl p-3">
+        <div>
+          <p class="font-bold">Channel 6</p>
+          <p class="text-sm text-gray-600">Earn ₹100</p>
+        </div>
+        <a href="https://t.me/+uO1wWSYzFZk2NzA1" target="_blank">
+          <button class="joinBtn bg-purple-500 text-white px-4 py-1 rounded-xl">Join</button>
+        </a>
+      </div>
+
+      <div class="flex justify-between items-center bg-gray-100 rounded-xl p-3">
+        <div>
+          <p class="font-bold">Channel 7</p>
+          <p class="text-sm text-gray-600">Earn ₹100</p>
+        </div>
+        <a href="https://t.me/+87QbICb9XlUwYTI1" target="_blank">
+          <button class="joinBtn bg-purple-500 text-white px-4 py-1 rounded-xl">Join</button>
+        </a>
+      </div>
+
+      <div class="flex justify-between items-center bg-gray-100 rounded-xl p-3">
+        <div>
+          <p class="font-bold">Channel 8</p>
+          <p class="text-sm text-gray-600">Earn ₹100</p>
+        </div>
+        <a href="https://t.me/addlist/nQsJn98hEi04Y2E1" target="_blank">
+          <button class="joinBtn bg-purple-500 text-white px-4 py-1 rounded-xl">Join</button>
+        </a>
+      </div>
+
+      <div class="flex justify-between items-center bg-gray-100 rounded-xl p-3">
+        <div>
+          <p class="font-bold">Channel 9</p>
+          <p class="text-sm text-gray-600">Earn ₹100</p>
+        </div>
+        <a href="https://t.me/+Z-rYqEkirxliN2I1" target="_blank">
+          <button class="joinBtn bg-purple-500 text-white px-4 py-1 rounded-xl">Join</button>
+        </a>
+      </div>
+
+      <div class="flex justify-between items-center bg-gray-100 rounded-xl p-3">
+        <div>
+          <p class="font-bold">Channel 10</p>
+          <p class="text-sm text-gray-600">Earn ₹100</p>
+        </div>
+        <a href="https://t.me/+nxUu-w3yNPs1OWY1" target="_blank">
+          <button class="joinBtn bg-purple-500 text-white px-4 py-1 rounded-xl">Join</button>
+        </a>
+      </div>
+    </div>
+
+    <!-- Withdraw -->
+    <div class="mt-6">
+      <label class="block text-sm font-semibold mb-1">UPI ID</label>
+      <input id="upi" type="text" placeholder="yourname@paytm" 
+             class="w-full border-2 border-yellow-400 rounded-lg p-2">
+      <p id="withdrawMsg" class="text-red-600 mt-2">Need ₹1000 to withdraw</p>
+      <button disabled id="withdrawBtn" 
+              class="w-full mt-3 bg-gray-400 text-white p-3 rounded-xl font-bold">
+        Withdraw
+      </button>
+    </div>
+
+  </div>
+
+  <script>
+    let balance = 200;
+    let goal = 1000;
+
+    function updateBalance(){
+      document.getElementById("balance").innerText = balance;
+      document.getElementById("balanceText").innerText = balance;
+      document.getElementById("progressBar").style.width = (balance/goal*100)+"%";
+
+      if(balance >= goal){
+        document.getElementById("withdrawBtn").disabled = false;
+        document.getElementById("withdrawBtn").classList.remove("bg-gray-400");
+        document.getElementById("withdrawBtn").classList.add("bg-green-600");
+        document.getElementById("withdrawMsg").innerText = "You can withdraw now!";
+        document.getElementById("withdrawMsg").classList.remove("text-red-600");
+        document.getElementById("withdrawMsg").classList.add("text-green-600");
+      }
+    }
+
+    // Join buttons (credit balance)
+    document.querySelectorAll(".joinBtn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        balance += 100;
+        updateBalance();
+        btn.disabled = true;
+        btn.innerText = "Joined";
+        btn.classList.remove("bg-purple-500");
+        btn.classList.add("bg-green-500");
+      });
